@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>teste</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="controls">
+        <label for="initialVelocity">Velocidade Inicial:</label>
+        <input type="number" id="initialVelocity" value="30" min="1" step="0.5">
+        
+        <label for="angle">Ângulo:</label>
+        <input type="number" id="angle" value="45" min="0" max="90" step="1">
+        
+        <label for="gravity">Gravidade:</label>
+        <input type="number" id="gravity" value="9.8" min="0.1" step="0.1">
+        
+        <button id="simulateButton">Lançar</button>
+    </div>
+    
+    <div id="simulation-area">
+        <canvas id="trajectoryCanvas"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
